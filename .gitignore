@@ -143,6 +143,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+quantum_sandbox_env/
 
 # Spyder project settings
 .spyderproject
